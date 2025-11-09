@@ -1,0 +1,15 @@
+.layout {
+  display: flex;
+  gap: 50px;
+}
+
+.buttonContainer {
+  display: flex;
+  gap: 20px;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
